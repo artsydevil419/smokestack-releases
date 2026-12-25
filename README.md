@@ -1,0 +1,51 @@
+# Smokestack
+
+Mastodon, Telegram and YouTube in one keyboard-friendly Windows program, built for screen
+reader users first. Read your timelines, chats and new videos in one window, or from any
+program with global hotkeys, the "invisible interface", in the style of TweeseCake and TWBlue.
+Smokestack speaks through NVDA, JAWS or Narrator, or Windows voices with no screen reader.
+Its sounds are steam trains.
+
+## Download
+
+Go to the Releases section of this page and download one of these:
+
+- **Smokestack-Setup.exe**: installs Smokestack for you, with Start menu shortcuts and an
+  optional desktop shortcut. No admin rights needed.
+- **Smokestack-Portable.zip**: unzip it anywhere, even a USB stick, and run `Smokestack.exe`.
+  Settings and sign-ins stay in the data folder beside it, so treat it like a key ring.
+
+VLC, yt-dlp and the Visual C++ runtime come with both, so there's nothing else to install.
+yt-dlp, which plays YouTube audio, updates itself once a day.
+
+Windows may warn that the program is from an unknown publisher, because it isn't signed.
+Choose More info, then Run anyway.
+
+## What it does
+
+- **Mastodon**: Home, Mentions, Notifications, Direct messages, Sent and Favourites, plus
+  local, federated, hashtags, bookmarks, your lists, post search and conversations. New posts
+  arrive the moment they're posted. Reply, boost, quote, favourite, bookmark, vote in polls,
+  edit your own posts, add content warnings and image descriptions, and schedule posts for later
+  by typing a time the way you'd say it, like "tomorrow 9am".
+- **Telegram**: signs in as you, so you see all your chats, groups and channels. Read, reply,
+  forward and delete messages, send files, and record and play voice messages.
+- **YouTube**: new uploads from the channels you follow, with no Google sign-in needed. Play a
+  video's audio, comment on videos, and hear when someone replies to your comments.
+- **Global hotkeys**: four layouts to choose from, including TweeseCake's and Fedra's keys, so
+  you can move through items, reply, play media and record voice messages from any program.
+- **Media player**: plays voice messages, audio attachments and YouTube audio, with keys to
+  pause, skip and change the volume.
+- **Remembers your place** in each timeline and chat between runs.
+- **Windows notifications** (optional) for direct messages, mentions, chat messages and
+  comments that arrive while you're in another program.
+
+Press F1 in Smokestack for its keyboard shortcuts, and Alt+Windows+H in any program for the
+list of global hotkeys.
+
+## Signing in
+
+Add accounts from the Smokestack menu. Mastodon signs in through your server's web page.
+Telegram asks for your own free App api_id and api_hash from my.telegram.org, and Smokestack
+walks you through getting them. YouTube needs no sign-in to follow channels; commenting walks
+you through a one-time Google setup. Your sign-ins stay on your computer.
