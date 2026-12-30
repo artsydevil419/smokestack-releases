@@ -20,7 +20,8 @@ yt-dlp, which plays YouTube audio, updates itself once a day.
 
 From version 2.8.0, Smokestack updates itself too. It checks for a new version when it starts
 and twice a day, tells you what's new, and asks before updating. Your settings and accounts are
-kept. Help, Check for updates checks straight away, and a setting turns the automatic checks off.
+kept. From 2.8.1 it does this without running any scripts, after Microsoft Defender mistook
+2.8.0's update helper for malware. Help, Check for updates checks straight away, and a setting turns the automatic checks off.
 
 Windows may warn that the program is from an unknown publisher, because it isn't signed.
 Choose More info, then Run anyway.
