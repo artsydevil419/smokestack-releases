@@ -37,10 +37,12 @@ Choose More info, then Run anyway.
   forward and delete messages, send files, record and play voice messages, and vote in and
   create polls.
 - **WhatsApp**: links as one of your linked devices with a pairing code, so you can read and
-  reply to your chats and groups and start new ones. It uses an unofficial library, so a spare
+  reply to your chats and groups, start new ones, and record and send voice messages. It uses an unofficial library, so a spare
   number is safest (see "Accounts can be banned" below).
 - **YouTube**: new uploads from the channels you follow, with no Google sign-in needed. Play a
   video's audio, comment on videos, and hear when someone replies to your comments.
+  Import your watch history, Watch later and playlists from Google Takeout, see your playlists
+  and liked videos when signed in, search a video's comments, and save any list as a CSV file.
 - **Global hotkeys**: four layouts to choose from, including TweeseCake's and Fedra's keys, so
   you can move through items, reply, play media and record voice messages from any program.
 - **Media player**: plays voice messages, audio attachments and YouTube audio, with keys to
