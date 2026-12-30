@@ -1,6 +1,6 @@
 # Smokestack
 
-Mastodon, Telegram and YouTube in one keyboard-friendly Windows program, built for screen
+Mastodon, Telegram, WhatsApp and YouTube in one keyboard-friendly Windows program, built for screen
 reader users first. Read your timelines, chats and new videos in one window, or from any
 program with global hotkeys, the "invisible interface", in the style of TweeseCake and TWBlue.
 Smokestack speaks through NVDA, JAWS or Narrator, or Windows voices with no screen reader.
@@ -18,6 +18,10 @@ Go to the Releases section of this page and download one of these:
 VLC, yt-dlp and the Visual C++ runtime come with both, so there's nothing else to install.
 yt-dlp, which plays YouTube audio, updates itself once a day.
 
+From version 2.8.0, Smokestack updates itself too. It checks for a new version when it starts
+and twice a day, tells you what's new, and asks before updating. Your settings and accounts are
+kept. Help, Check for updates checks straight away, and a setting turns the automatic checks off.
+
 Windows may warn that the program is from an unknown publisher, because it isn't signed.
 Choose More info, then Run anyway.
 
@@ -26,16 +30,20 @@ Choose More info, then Run anyway.
 - **Mastodon**: Home, Mentions, Notifications, Direct messages, Sent and Favourites, plus
   local, federated, hashtags, bookmarks, your lists, post search and conversations. New posts
   arrive the moment they're posted. Reply, boost, quote, favourite, bookmark, vote in polls,
-  edit your own posts, add content warnings and image descriptions, and schedule posts for later
+  create polls, edit your own posts, add content warnings and image descriptions, and schedule posts for later
   by typing a time the way you'd say it, like "tomorrow 9am".
 - **Telegram**: signs in as you, so you see all your chats, groups and channels. Read, reply,
-  forward and delete messages, send files, and record and play voice messages.
+  forward and delete messages, send files, record and play voice messages, and vote in and
+  create polls.
+- **WhatsApp**: links as one of your linked devices with a pairing code, so you can read and
+  reply to your chats and groups and start new ones. It uses an unofficial library, so a spare
+  number is safest.
 - **YouTube**: new uploads from the channels you follow, with no Google sign-in needed. Play a
   video's audio, comment on videos, and hear when someone replies to your comments.
 - **Global hotkeys**: four layouts to choose from, including TweeseCake's and Fedra's keys, so
   you can move through items, reply, play media and record voice messages from any program.
 - **Media player**: plays voice messages, audio attachments and YouTube audio, with keys to
-  pause, skip and change the volume.
+  pause, skip, change the volume and play faster or slower, from half speed to 3 times speed.
 - **Remembers your place** in each timeline and chat between runs.
 - **Windows notifications** (optional) for direct messages, mentions, chat messages and
   comments that arrive while you're in another program.
