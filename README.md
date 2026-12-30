@@ -38,7 +38,7 @@ Choose More info, then Run anyway.
   create polls.
 - **WhatsApp**: links as one of your linked devices with a pairing code, so you can read and
   reply to your chats and groups and start new ones. It uses an unofficial library, so a spare
-  number is safest.
+  number is safest (see "Accounts can be banned" below).
 - **YouTube**: new uploads from the channels you follow, with no Google sign-in needed. Play a
   video's audio, comment on videos, and hear when someone replies to your comments.
 - **Global hotkeys**: four layouts to choose from, including TweeseCake's and Fedra's keys, so
@@ -51,6 +51,23 @@ Choose More info, then Run anyway.
 
 Press F1 in Smokestack for its keyboard shortcuts, and Alt+Windows+H in any program for the
 list of global hotkeys.
+
+## Accounts can be banned for using a third-party app
+
+Smokestack is a third-party app. It isn't made or approved by Meta, Telegram, Google or any
+Mastodon server. Some services don't allow unofficial apps, or watch them closely, and can limit,
+suspend or ban an account that uses one. You use Smokestack at your own risk, and Smokestack
+can't get a banned account back.
+
+- **WhatsApp**: the biggest risk. WhatsApp's terms don't allow unofficial apps, and Smokestack
+  links through an unofficial library, so Meta can suspend or ban the number. Use a spare number
+  if you can.
+- **Telegram**: Telegram allows third-party apps through its official API, but it sometimes
+  limits or bans accounts it thinks are misusing it, more often new accounts and numbers.
+- **YouTube**: following channels needs no sign-in. Playing audio uses yt-dlp, which YouTube's
+  terms don't allow, though it doesn't use your account. Commenting uses Google's official API.
+- **Mastodon**: apps are welcome, and Smokestack uses the official API. Your server's own rules
+  still apply.
 
 ## Signing in
 
